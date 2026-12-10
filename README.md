@@ -17,10 +17,11 @@ Hong Kong HQ · GMT+8 · Fixed quote within 2 hours
 
 | | Service | What you get | From |
 |:-:|---|---|--:|
-| 01 | **Multilingual websites** | Each language on its own URL, hreflang + sitemap, right-to-left Arabic, WhatsApp / enquiry buttons | $990 |
-| 02 | **MVPs** | Login, one complete flow, database + admin view, a deployed demo you can share | $4,800 |
-| 03 | **AI integration** | LLM features, chatbots and agents inside your product; your keys stay yours | Quote |
-| 04 | **Security & hardening** | HTTPS + security headers, Cloudflare in front, SSH / firewall / backup audit | Quote |
+| 01 | **Multilingual websites** | Each language on its own URL, hreflang + sitemap, right-to-left Arabic, WhatsApp / enquiry buttons | $700 |
+| 02 | **Apps & mini-programs** | iOS, Android, WeChat / Alipay / Douyin mini-programs from one codebase, native UI on each | $1,500 |
+| 03 | **MVPs** | Login, one complete flow, database + admin view, a deployed demo you can share | $3,000 |
+| 04 | **AI integration** | LLM features, chatbots and agents inside your product; your keys stay yours | Quote |
+| 05 | **Security & hardening** | HTTPS + security headers, Cloudflare in front, SSH / firewall / backup audit | $500 |
 
 ## Live demos
 
